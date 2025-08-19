@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <title>Quicklist</title>
+    <link rel="shortcut icon" href="assets/favicon.svg" type="image/x-icon" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css"
+    />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/fill/style.css"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <img src="assets/logo.png" alt="" />
+    </header>
+    <main>
+      <div class="heading">
+        <span><i class="ph ph-arrow-left"></i> Voltar</span>
+        <h1>Compras da Semana</h1>
+      </div>
+
+      <form>
+        <input id="input" type="text" placeholder="Adicionar um novo item" />
+        <button id="button" type="submit">Adicionar</button>
+      </form>
+
+      <div class="listContainer">
+        <ul>
+          <li class="listItem">
+            <input id="checkbox" type="checkbox" />
+            <p>Pão de Forma</p>
+            <button id="deleteButton">
+              <i class="ph ph-trash ph-bold"></i>
+            </button>
+          </li>
+          <li class="listItem">
+            <input id="checkbox" type="checkbox" />
+            <p>Café preto</p>
+            <button id="deleteButton">
+              <i class="ph ph-trash ph-bold"></i>
+            </button>
+          </li>
+          <li class="listItem">
+            <input id="checkbox" type="checkbox" />
+            <p>Suco de laranja</p>
+            <button id="deleteButton">
+              <i class="ph ph-trash ph-bold"></i>
+            </button>
+          </li>
+          <li class="listItem">
+            <input id="checkbox" type="checkbox" />
+            <p>Bolacha</p>
+            <button id="deleteButton">
+              <i class="ph ph-trash ph-bold"></i>
+            </button>
+          </li>
+        </ul>
+      </div>
+      <div id="removeAlert" class="removeWarning">
+        <p><i class="ph ph-warning"></i>O item foi removido da lista.</p>
+      </div>
+    </main>
+
+    <script src="scripts.js" type="module"></script>
+  </body>
+</html>
